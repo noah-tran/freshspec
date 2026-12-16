@@ -98,10 +98,11 @@ flowchart LR
 ## Installation
 
 ### Claude Code / Plugin Marketplace
-Install directly from GitHub:
+Add the FreshSpec marketplace directly inside Claude Code:
 
-```bash
-claude plugin add https://github.com/noah-tran/freshspec
+```text
+/plugin marketplace add noah-tran/freshspec
+/plugin install freshspec@freshspec
 ```
 
 Or clone into your local plugins/skills directory:

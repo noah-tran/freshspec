@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "freshspec",
+  "owner": {
+    "name": "noah-tran"
+  },
+  "metadata": {
+    "description": "FreshSpec — Local-first, zero-dependency Stale-Doc & Contradiction Detector for PRDs, meeting notes, pricing sheets, and SOPs."
+  },
+  "plugins": [
+    {
+      "name": "freshspec",
+      "source": "./",
+      "description": "Keep your PRDs, meeting notes, pricing sheets, and SOPs aligned—with near-zero token burn.",
+      "version": "1.0.0",
+      "author": {
+        "name": "noah-tran"
+      },
+      "homepage": "https://github.com/noah-tran/freshspec#readme",
+      "repository": "https://github.com/noah-tran/freshspec",
+      "license": "MIT",
+      "keywords": [
+        "PRD",
+        "stale-docs",
+        "sync",
+        "specifications",
+        "pricing",
+        "consistency",
+        "PM",
+        "SMB",
+        "SOP"
+      ],
+      "category": "productivity"
+    }
+  ]
+}

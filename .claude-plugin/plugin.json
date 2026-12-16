@@ -1,18 +1,17 @@
 {
   "name": "freshspec",
-  "displayName": "FreshSpec — Stale-Doc & Contradiction Detector for PRDs & Business Docs",
   "version": "1.0.0",
-  "description": "Keep your PRDs, meeting notes, pricing sheets, and SOPs aligned—with near-zero token burn. Local-first, zero-dependency semantic & factual drift detector for .md, .txt, .docx, and .pdf files.",
+  "description": "FreshSpec — Stale-Doc & Contradiction Detector for PRDs & Business Docs. Keep your PRDs, meeting notes, pricing sheets, and SOPs aligned—with near-zero token burn.",
   "author": {
     "name": "noah-tran",
     "url": "https://github.com/noah-tran"
   },
-  "repository": "https://github.com/noah-tran/freshspec",
   "homepage": "https://github.com/noah-tran/freshspec#readme",
+  "repository": "https://github.com/noah-tran/freshspec",
   "license": "MIT",
   "keywords": [
     "PRD",
-    "stale docs",
+    "stale-docs",
     "sync",
     "specifications",
     "pricing",
@@ -26,19 +25,5 @@
   ],
   "skills": [
     "./skills/freshspec"
-  ],
-  "commands": [
-    {
-      "name": "/freshspec",
-      "description": "Scan the workspace for cross-document contradictions and stale facts with near-zero token burn."
-    },
-    {
-      "name": "/freshspec check <file>",
-      "description": "Check downstream drift impact when a single PRD, meeting note, or pricing sheet changes."
-    },
-    {
-      "name": "/freshspec apply <ids>",
-      "description": "Apply user-approved surgical SEARCH -> REPLACE patches to outdated documents."
-    }
   ]
 }
